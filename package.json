@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-create-files",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "description": "Create files stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
