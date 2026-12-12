@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-create-files",
-  "version": "1.3.2",
+  "version": "1.3.5",
   "description": "Create files stage for JSON API Builder.",
   "type": "module",
   "main": "./src/index.js",
@@ -38,6 +38,6 @@
   "homepage": "https://keshavsoft.github.io/json-api-builder-create-files/",
   "devDependencies": {
     "json-api-builder-create-folders": "^1.2.1",
-    "json-api-builder-input": "^1.1.1"
+    "json-api-builder-input": "^1.2.1"
   }
 }
